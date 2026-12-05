@@ -639,3 +639,7 @@ Paid distribution, multiplayer, an installer outside Steam, NoSL-only builds, th
   fix (a step that loops fails instead). Hellos ready with REGENT's and SILENT's own nets. The commit timed out with the
   content through (the public API: updated 07:32:29Z), then the 17 texts alone. Installed in `mods/` over 1.1.0 (moved
   to `tmp/release-1.1.1/`). Right after, signed out, the page is still the error page: waits for approval again.
+- 2026-12-05 Taiwan: with 1.1.1 still held on the Workshop (the user, signed in: 還是在審核), the user: "你把整個mod放到
+  github上吧". GitHub release `mod-1.1.1` (target the 1.1.1 commit): one zip per platform (linux-x64, osx-arm64,
+  win-x64; each `Sts2Ai/` with the mod, that platform's brain, both champions' files and the nets, ~160 MB), unzipped
+  into the game's `mods/`; the notes tell Mac players to clear the quarantine attribute. Zips in tmp/release-1.1.1/gh/.
