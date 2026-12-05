@@ -633,3 +633,9 @@ Paid distribution, multiplayer, an installer outside Steam, NoSL-only builds, th
   characters, SL and NoSL. The game closed here, the Mac's too (no local copy there). The first commit timed out with the
   content through (the public API: updated 05:02:25Z), then the texts alone. Installed in `mods/` over 1.0.22 (moved to
   `tmp/modeng/old-installs/`); the game not started on it yet. Note: tmp/release-1.1.0/note.txt.
+- 2026-12-05 15:32 Taiwan: 1.1.1 uploaded (the user: 更新一下sts2的mod, 之前一直更新不了). 1.1.0 (11-25) never showed
+  publicly: signed out the item page is still Steam's error page, while other authors' items created and updated today
+  show at once, so the Workshop's moderation runs again and only our update stayed held. 1.1.1 carries the engine's hang
+  fix (a step that loops fails instead). Hellos ready with REGENT's and SILENT's own nets. The commit timed out with the
+  content through (the public API: updated 07:32:29Z), then the 17 texts alone. Installed in `mods/` over 1.1.0 (moved
+  to `tmp/release-1.1.1/`). Right after, signed out, the page is still the error page: waits for approval again.
